@@ -1,0 +1,5 @@
+@import "tailwindcss";
+#p2::-webkit-scrollbar {
+  display: none;
+}
+
